@@ -1,9 +1,11 @@
 import os
 from bisect import*
-f=os.listdir('/input')[0]
-i=map(int,open('/input/'+f).read().split())
+a=os.getenv('MAKEFUN_INPUT_DIR','/input')
+b=os.getenv('MAKEFUN_OUTPUT_DIR','/output')
+f=os.listdir(a)[0]
+i=map(int,open(a+'/'+f).read().split())
 n=next
-w=open('/output/'+f[:-2]+'out','w')
+w=open(f"{b}/{f[:-2]}out",'w')
 for _ in[0]*n(i):
  d=[]
  for _ in[0]*n(i):
